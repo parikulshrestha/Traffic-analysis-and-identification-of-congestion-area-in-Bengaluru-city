@@ -1,1 +1,3 @@
-
+-- Week 2: Business Intelligence SQL Analysis
+-- Project: Bengaluru Traffic Analysis
+-- Domain: AI-Enabled Business Intelligence
