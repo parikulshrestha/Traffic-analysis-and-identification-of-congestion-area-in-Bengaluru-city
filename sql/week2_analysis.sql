@@ -75,3 +75,6 @@ WHERE CustomerId IN (
     WHERE Total > 10
 );
 
+-- SQL Murder Mystery 
+
+
